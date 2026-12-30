@@ -422,3 +422,26 @@ img,svg{max-width:100%}
   .section h2,.contact h2{font-size:36px}
   .btn{padding:14px 10px;font-size:15.5px}
 }
+
+/* Sage Haze moving gradient, hero and contact only.
+   Mesh, light, matte. Canvas is inserted by script.js behind content;
+   without JS or WebGL the static radial wash below is the fallback.
+   Fades land exactly on the neighbouring white (#ffffff) so there
+   is no seam where a gradient section meets the next section. */
+.sage-haze{position:relative;isolation:isolate;overflow:hidden;
+  background:
+    radial-gradient(110% 90% at 18% 8%, rgba(179,199,168,.34) 0%, rgba(179,199,168,0) 55%),
+    radial-gradient(90% 80% at 88% 22%, rgba(122,153,117,.22) 0%, rgba(122,153,117,0) 58%),
+    linear-gradient(180deg,#eef0e6 0%,#f7f7f4 55%,#ffffff 100%)}
+.sage-haze>.wrap{position:relative;z-index:1}
+.gradient-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
+/* Seamless edge fades, 220px, eased, landing on neighbour white */
+.hero.sage-haze::after,.contact.sage-haze::after{content:"";position:absolute;left:0;right:0;bottom:0;height:220px;z-index:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.55) 45%,rgba(255,255,255,.92) 78%,#ffffff 100%)}
+.contact.sage-haze::before{content:"";position:absolute;left:0;right:0;top:0;height:220px;z-index:0;pointer-events:none;
+  background:linear-gradient(0deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.55) 45%,rgba(255,255,255,.92) 78%,#ffffff 100%)}
+/* Footer meets the contact fade on white, no divider line */
+.footer{border-top:0}
+@media (max-width:640px){
+  .hero.sage-haze::after,.contact.sage-haze::after,.contact.sage-haze::before{height:180px}
+}

@@ -8,7 +8,8 @@ Live: https://mattmac02.github.io/kyle-deverell-portfolio/
 
 - Audience: hiring managers and collaborators. Job: prove BI impact fast. Primary action: contact by email or LinkedIn.
 - Technical minimal in the Apple and Aesop line, with Linear hairlines and numbered rows. Named system: Vercel Geist tokens and anatomy (Geist Sans, Geist Mono, near neutral surfaces, hairline borders).
-- White minimalist brief overrides the moving gradient default in the excellent web UI design skill: white and #f7f7f4 surfaces dominate, ink #1a1a18, and a muted sage and olive palette (about #7a8464 for large type, darkened to #55603f for small text) taken from a Dribbble portfolio reference Matt supplied. Principles borrowed, not copied: oversized name as the hero object with small labels tucked above the letterforms, a sage panel the name overlaps, circular menu button with year opposite, very large section headings with small grey copy, and stats separated by hairline dividers.
+- White minimalist brief: white and #f7f7f4 surfaces dominate, ink #1a1a18, and a muted sage and olive palette (about #7a8464 for large type, darkened to #55603f for small text) taken from a Dribbble portfolio reference Matt supplied. Matt approved one subtle moving gradient on Dec 30, 2026, hero and contact only, so the white site stays dominant.
+- Moving gradient, Sage Haze dials: pattern Mesh, palette base 0.92,0.93,0.88 / mid 0.70,0.78,0.66 / peak 0.48,0.60,0.46, direction angle -8 degrees, finish matte (desaturation 0.16, grain 0.03 light style, peak softened to a 0.38 mix with a final blend toward base of 0.62 in the hero and 0.45 in contact), motion speed 0.6 with cursor reactivity eased at 0.04 per frame and settle to centre on leave. Real WebGL domain-warped fbm shader per the excellent web UI design gradient recipes, canvas behind content at 0.66 of device pixel ratio capped at 1.5, paused off screen, one static frame under prefers-reduced-motion, static radial Sage Haze fallback without WebGL or JavaScript. Hero fades into the white About section and contact eases in from Beyond Work and out to the footer over 220px (180px mobile), landing exactly on white with no seam. Principles borrowed, not copied: oversized name as the hero object with small labels tucked above the letterforms, a sage panel the name overlaps, circular menu button with year opposite, very large section headings with small grey copy, and stats separated by hairline dividers.
 - Editorial serif italic for emphasis in body headlines, mono for labels and numbers, generous whitespace, no glass cards, no emoji icons. The hero is portrait led like the reference: the oversized name overlaps a sage panel holding Kyle's portrait, with a small scroll cue in the panel corner. Hero stats appear once, in the stats row below the panel. A placeholder portrait ships for now (see below).
 - Transitions: hero load stagger, scroll reveals, sticky nav with backdrop blur on scroll, animated stat counters, underline sweep nav, row shift on hover, smooth experience accordion. All honour prefers-reduced-motion, and content stays visible if JavaScript fails.
 - Mobbin MCP was not connected in the build session, so no Mobbin search was run. Governing references: Apple for restraint and type, Linear for hairlines and rows, Aesop for whitespace.
@@ -21,7 +22,7 @@ Static HTML, CSS and JavaScript. No build step. Deployed to GitHub Pages by the 
 
 - `index.html`: content and structure
 - `styles.css`: design tokens, layout, transitions, mobile composition
-- `script.js`: nav state, mobile menu, reveals, counters, accordion
+- `script.js`: nav state, mobile menu, reveals, counters, accordion, Sage Haze gradient
 - `favicon.svg`: KD monogram
 - `assets/kyle-placeholder.svg`: placeholder portrait
 
