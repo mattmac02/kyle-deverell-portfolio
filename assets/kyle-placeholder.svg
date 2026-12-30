@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Placeholder portrait for Kyle Deverell">
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#98a183"/>
+      <stop offset="0.55" stop-color="#7a8464"/>
+      <stop offset="1" stop-color="#5f684c"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#field)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.14">
+    <circle cx="400" cy="430" r="250"/><circle cx="400" cy="430" r="330"/><circle cx="400" cy="430" r="415"/>
+  </g>
+  <g fill="#454e35">
+    <circle cx="400" cy="438" r="92"/>
+    <path d="M400 566c-118 0-204 74-224 198l-10 236h468l-10-236c-20-124-106-198-224-198z"/>
+  </g>
+  <g fill="#ffffff" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="150" font-size="44" font-weight="700" letter-spacing="6">KD</text>
+    <text x="400" y="212" font-size="26" font-weight="600">Photo of Kyle coming soon</text>
+    
+  </g>
+  <rect width="800" height="1000" filter="url(#grain)" opacity="0.05"/>
+</svg>
