@@ -12,12 +12,22 @@
   /* Mobile menu */
   var btn = document.getElementById('menuBtn');
   var links = document.getElementById('navLinks');
-  btn.addEventListener('click', function () {
-    var open = links.classList.toggle('open');
+  function setMenu(open) {
+    links.classList.toggle('open', open);
     btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  btn.addEventListener('click', function () {
+    setMenu(!links.classList.contains('open'));
   });
   links.addEventListener('click', function (e) {
-    if (e.target.closest('a')) { links.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    if (e.target.closest('a')) setMenu(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (links.classList.contains('open') && !e.target.closest('#nav')) setMenu(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); btn.focus(); }
   });
 
   /* Scroll reveals */

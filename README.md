@@ -32,7 +32,7 @@ Replace the single `img.hero-portrait` element in `index.html`: save the real ph
 ## Content notes
 
 - Sections: About Me (with core values: Collaboration, Authenticity, Growth Mindset), Recent Work at Interac, What I Do, Engineering Projects from Queen's (RowTech Pro, walking and jumping classifier, GlobeTrotter, plus three earlier builds), Experience, Skills and Education, Beyond Work, Contact.
-- LinkedIn conflict to resolve: the resume links to linkedin.com/in/kyleevelyngrace and the Notion page links to linkedin.com/in/kyledeverell. The site currently uses the resume link. Confirm the correct profile with Kyle and update both links in `index.html` if needed.
+- LinkedIn: linkedin.com/in/kyleevelyngrace, confirmed by Matt Dec 30, 2026. The older Notion page link (/in/kyledeverell) is not used.
 
 ## Privacy note
 
